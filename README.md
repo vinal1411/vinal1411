@@ -81,6 +81,6 @@ Developing a content-based recommendation system using similarity techniques.
 
 📫 Connect With Me
 
-💼 LinkedIn: (www.linkedin.com/in/vinal-pati)
+💼 LinkedIn: (www.linkedin.com/in/vinal-patil)
 
 📧 Email: (patilvinal4@gmail.com)
